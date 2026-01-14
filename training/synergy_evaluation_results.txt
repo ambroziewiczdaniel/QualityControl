@@ -1,0 +1,16 @@
+=== SYNERGY EVALUATION RESULTS ===
+Surface Model: Loaded
+Shape Model:   Loaded
+------------------------------
+Total Images: 176
+Accuracy:     0.9943
+Precision:    0.9815
+Recall:       1.0000
+F1 Score:     0.9907
+------------------------------
+Confusion Matrix:
+[[122   1]
+ [  0  53]]
+------------------------------
+Misclassified Images (1):
+- cookie_76_20251123_162933_1fa3ddc8.png: True=good, Pred=anomaly, Score=0.6116

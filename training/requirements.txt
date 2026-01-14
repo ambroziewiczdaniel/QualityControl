@@ -1,0 +1,4 @@
+anomalib
+pandas
+numpy<2.0
+openvino-dev
